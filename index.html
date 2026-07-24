@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRUITS AND VEGETABLES</title>
+    <link rel="icon" href="img/carrot.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <nav class="navBar d-flex">
+            <!-- ////// mobile menu//// -->
+            <section class="d-desktop-none">
+                <a href="#mobileSection"><img src="img/menu.svg" class="menuIconMobile"></a>
+            </section>
+            <!-- /////////////////////////////// -->
+            <h3>FOODMART</h3>
+            <!-- ul for products -->
+            <ul class="menu d-flex d-mobile-none">
+                <li>Home</li>
+                <li>Fruit</li>
+                <li>Vegetable</li>
+            </ul>
+            <!-- main box for input and select -->
+            <div class="searchBox d-flex d-mobile-none">
+                <input type="search" placeholder="search products">
+                <select>
+                    <option>All Categories</option>
+                    <option>Food</option>
+                    <option>Fruit</option>
+                    <option>Vegetable</option>
+                </select>
+                <img src="img/magnify.png">
+            </div>
+            <!-- main box for icons and their labels -->
+            <section class="operation d-flex d-mobile-none">
+                <div class="iconBox d-flex">
+                    <img src="img/profile.svg">
+                    <label>Profile</label>
+                </div>
+                <div class="iconBox d-flex">
+                    <img src="img/heart.svg">
+                    <label>wishList</label>
+                </div>
+                <div class="iconBox d-flex">
+                    <img src="img/buy.svg">
+                    <label>myCart</label>
+                </div>
+            </section>
+        </nav>
+        <!-- yellow banner -->
+        <section class="banner">
+            <label class="badge">daily Discount</label>
+            <h1 class="title">Fruits &<br>Vegetables</h1>
+            <p class="about">these superfoods are packed with vital nutrients including vitamins and minerals
+                that can help keep you health.plus,they are easy to enjoy-just add water and ley the magic happen!</p>
+            <button class="btnBanner d-flex">
+                <span>View More</span>
+                <span>></span>
+            </button>
+            <div class="diCount">
+                <img class="W-100" src="img/greenCicle.png">
+                <strong>-20%</strong>
+            </div>
+            <div class="fruitBanner">
+                <img src="img/allfruit.png" class="frPicture">
+            </div>
+        </section>
+    </header>
+
+    <main class="container">
+        <!-- mobile menu section  -->
+        <section id="mobileSection" class="mobileSection d-flex ">
+            <div class="mainDiveSearchMobile ">
+                <div class="cancel">
+                    <a href="#" class="cancelIcon">❌</a>
+                </div>
+                <div class="searchAndSelectInMobile d-flex">
+                    <input type="search" placeholder="search products">
+                    <select>
+                        <option>All Categories</option>
+                        <option>Fruits</option>
+                        <option>vegetables</option>
+                    </select>
+                    <img src="img/magnify.png" class="magnifyMobile">
+                </div>
+            </div>
+            <ul class="UlMobile">
+                <li>Home</li>
+                <li>Fruit</li>
+                <li>Vegetable</li>
+                <li class="mt-2 ">Profile</li>
+                <li>Wishlist</li>
+                <li>Mt Cart</li>
+            </ul>
+        </section>
+        <!-- ///////////////////////////////////////// -->
+        <section class="productIntroduction">
+            <!-- introduction part1 -->
+            <div class="titleIntroduction d-flex mt-4">
+                <strong class="textTitleInt">Love our Categories</strong>
+                <button class="titleBtn d-flex">Show more <span>></span></button>
+            </div>
+            <!-- product items -->
+            <div class="productSection d-flex">
+                <!-- item1 -->
+                <div class="productItem">
+                    <img src="img/blueBerry.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Fruits</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item2 -->
+                <div class="productItem">
+                    <img src="img/fr1.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Vegetables</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item3 -->
+                <div class="productItem">
+                    <img src="img/bread1.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Bakers</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item4 -->
+                <div class="productItem">
+                    <img src="img/juice.webp" class="productImg">
+                    <div class="productInformation">
+                        <h3>Juice</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item5 -->
+                <div class="productItem">
+                    <img src="img/cake1.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Cake</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item6 -->
+                <div class="productItem">
+                    <img src="img/smoot2.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Smoothies</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!--item7-->
+                <div class="productItem">
+                    <img src="img/egg.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Egg</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+                <!-- item8 -->
+                <div class="productItem">
+                    <img src="img/noodleM.jpg" class="productImg">
+                    <div class="productInformation">
+                        <h3>Noodle</h3>
+                        <p>so what you are looking for fresh produce meals</p>
+                        <button class="d-flex">
+                            <span>View More</span>
+                            <span>></span>
+                        </button>
+                    </div>
+                    <div class="productCover"></div>
+                </div>
+            </div>
+        </section>
+        <!-- product discounts best seller -->
+        <!-- title -->
+        <section class="productIntroduction2">
+            <div class="titleIntroduction d-flex">
+                <strong class="textTitleInt">Love our Categories</strong>
+                <button class="titleBtn d-flex">Show more <span>></span></button>
+            </div>
+        </section>
+        <!-- discounted products -->
+        <!-- sort1 pf discounted products -->
+        <section class="cardSection d-flex m-b-5">
+            <div class="cardItem d-flex cardItemWhite">
+                <img src="img/apple.png" class="cardImg">
+                <div class="cardInformation d-flex">
+                    <span class="CardTitle">Fruits</span>
+                    <strong>Pomme</strong>
+                    <!-- stars -->
+                    <div class="starBox d-flex">
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9734;</span>
+                        <span class="rating">(1)</span>
+                    </div>
+                    <!-- prices and discounts -->
+                    <div class="sellBox d-flex">
+                        <b>175.00</b>
+                        <small>DA</small>
+                        <del>240.00</del>
+                        <small>DA</small>
+                    </div>
+                    <!-- size and quantity inputs -->
+                    <div class="inputBox d-flex">
+                        <div class="sizeBox">
+                            <label>Size</label>
+                            <div class="optionBox">
+                                <select class="KgSelect">
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                </select>
+                                <small class="Kg">Kg</small>
+                            </div>
+                        </div>
+                        <div class="QuantityBox">
+                            <label>Quantity</label>
+                            <div class="QuantityDiv">
+                                <input type="number" class="quantityInput">
+                                <small class="QuantitySmallNegative">-</small>
+                                <small class="QuantitySmallPlus">+</small>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- button -->
+                    <button class="cardBtn d-flex">Add to cart <span>></span></button>
+                </div>
+                <span class="heart">&#9825;</span>
+            </div>
+            <!-- sort2 of discounted products -->
+            <div class="cardItem d-flex cardItemWhite">
+                <img src="img/broccli.jpg" class="cardImg">
+                <div class="cardInformation d-flex">
+                    <span class="CardTitle">Juices</span>
+                    <strong>Brocoli Shake</strong>
+                    <!-- stars -->
+                    <div class="starBox d-flex">
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9734;</span>
+                        <span class="rating">(1)</span>
+                    </div>
+                    <!-- prices and discounts -->
+                    <div class="sellBox d-flex">
+                        <b>175.00</b>
+                        <small>DA</small>
+                        <del>240.00</del>
+                        <small>DA</small>
+                    </div>
+                    <!-- size and quantity inputs -->
+                    <div class="inputBox d-flex">
+                        <div class="sizeBox">
+                            <label>Size</label>
+                            <div class="optionBox">
+                                <select class="KgSelect">
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                </select>
+                                <small class="Kg">Kg</small>
+                            </div>
+                        </div>
+                        <div class="QuantityBox">
+                            <label>Quantity</label>
+                            <div class="QuantityDiv">
+                                <input type="number" class="quantityInput">
+                                <small class="QuantitySmallNegative">-</small>
+                                <small class="QuantitySmallPlus">+</small>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- button -->
+                    <button class="cardBtn d-flex ">Add to cart <span>></span></button>
+                </div>
+                <span class="heart">&#9825;</span>
+            </div>
+            <!-- sort3 of discounted products -->
+            <div class="cardItem d-flex cardItemWhite">
+                <img src="img/donut2.jpg" class="cardImg">
+                <div class="cardInformation d-flex">
+                    <span class="CardTitle">Bakers</span>
+                    <strong>Donuts</strong>
+                    <!-- stars -->
+                    <div class="starBox d-flex">
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9734;</span>
+                        <span class="rating">(1)</span>
+                    </div>
+                    <!-- prices and discounts -->
+                    <div class="sellBox d-flex">
+                        <b>175.00</b>
+                        <small>DA</small>
+                        <del>240.00</del>
+                        <small>DA</small>
+                    </div>
+                    <!-- size and quantity inputs -->
+                    <div class="inputBox d-flex">
+                        <div class="sizeBox">
+                            <label>Size</label>
+                            <div class="optionBox">
+                                <select class="KgSelect">
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                </select>
+                                <small class="Kg">Kg</small>
+                            </div>
+                        </div>
+                        <div class="QuantityBox">
+                            <label>Quantity</label>
+                            <div class="QuantityDiv">
+                                <input type="number" class="quantityInput">
+                                <small class="QuantitySmallNegative">-</small>
+                                <small class="QuantitySmallPlus">+</small>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- button -->
+                    <button class="cardBtn d-flex ">Add to cart <span>></span></button>
+                </div>
+                <span class="heart">&#9825;</span>
+            </div>
+        </section>
+        <!-- categories -->
+        <!-- the green section -->
+        <section class="mainCategorySection">
+            <section class="productIntroduction2 ">
+                <div class="titleIntroduction mt-1 d-flex">
+                    <strong class="textTitleInt colorWhite">Love our Categories</strong>
+                    <button class="titleBtn d-flex">Show more <span>></span></button>
+                </div>
+            </section>
+            <ul class="CategoriesUl d-flex">
+                <li tabindex="1">All Categories</li>
+                <li tabindex="1">Vegetables</li>
+                <li tabindex="1">Fruits</li>
+                <li tabindex="1">Juices</li>
+                <li tabindex="1">Bakers</li>
+            </ul>
+            <!-- discounted products -->
+            <!-- sort1 pf discounted products -->
+            <section class="cardSection   mt-1 d-flex">
+                <img src="img/left.png" class="leftFlash">
+                <div class="cardItem colorWhite borderWhite d-flex">
+                    <img src="img/apple2.jpg" class="cardImg">
+                    <div class="cardInformation d-flex">
+                        <span class="CardTitle">Fruits</span>
+                        <strong>Pomme</strong>
+                        <!-- stars -->
+                        <div class="starBox d-flex">
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star colorWhite"> &#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <!-- prices and discounts -->
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                            <del>240.00</del>
+                            <small>DA</small>
+                        </div>
+                        <!-- size and quantity inputs -->
+                        <div class="inputBox d-flex">
+                            <div class="sizeBox">
+                                <label>Size</label>
+                                <div class="optionBox">
+                                    <select class="KgSelect borderWhite colorWhite">
+                                        <option class="blackColor">1</option>
+                                        <option class="blackColor">2</option>
+                                        <option class="blackColor">3</option>
+                                    </select>
+                                    <small class="Kg">Kg</small>
+                                </div>
+                            </div>
+                            <div class="QuantityBox">
+                                <label>Quantity</label>
+                                <div class="QuantityDiv">
+                                    <input type="number" class="quantityInput bgGreen borderWhite">
+                                    <small class="QuantitySmallNegative">-</small>
+                                    <small class="QuantitySmallPlus">+</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- button -->
+                        <button class="cardBtn d-flex">Add to cart <span>></span></button>
+                    </div>
+                    <span class="heart">&#9825;</span>
+                </div>
+                <!-- sort2 of discounted products -->
+                <div class="cardItem colorWhite borderWhite d-flex">
+                    <img src="img/broccli.jpg" class="cardImg">
+                    <div class="cardInformation d-flex">
+                        <span class="CardTitle">Juices</span>
+                        <strong>Brocoli Shake</strong>
+                        <!-- stars -->
+                        <div class="starBox d-flex">
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star colorWhite"> &#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <!-- prices and discounts -->
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                            <del>240.00</del>
+                            <small>DA</small>
+                        </div>
+                        <!-- size and quantity inputs -->
+                        <div class="inputBox d-flex">
+                            <div class="sizeBox">
+                                <label>Size</label>
+                                <div class="optionBox">
+                                    <select class="KgSelect borderWhite colorWhite">
+                                        <option class="blackColor">1</option>
+                                        <option class="blackColor">2</option>
+                                        <option class="blackColor">3</option>
+                                    </select>
+                                    <small class="Kg">Kg</small>
+                                </div>
+                            </div>
+                            <div class="QuantityBox">
+                                <label>Quantity</label>
+                                <div class="QuantityDiv">
+                                    <input type="number" class="quantityInput bgGreen borderWhite">
+                                    <small class="QuantitySmallNegative">-</small>
+                                    <small class="QuantitySmallPlus">+</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- button -->
+                        <button class="cardBtn d-flex">Add to cart <span>></span></button>
+                    </div>
+                    <span class="heart yellowColor">&#9829;</span>
+                </div>
+                <!-- sort3 of discounted products -->
+                <div class="cardItem colorWhite borderWhite d-flex">
+                    <img src="img/donut2.jpg" class="cardImg">
+                    <div class="cardInformation d-flex">
+                        <span class="CardTitle">Bakers</span>
+                        <strong>Donuts</strong>
+                        <!-- stars -->
+                        <div class="starBox d-flex">
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star"> &#9733;</span>
+                            <span class="star colorWhite"> &#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <!-- prices and discounts -->
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                            <del>240.00</del>
+                            <small>DA</small>
+                        </div>
+                        <!-- size and quantity inputs -->
+                        <div class="inputBox d-flex">
+                            <div class="sizeBox">
+                                <label>Size</label>
+                                <div class="optionBox">
+                                    <select class="KgSelect borderWhite colorWhite">
+                                        <option class="blackColor">1</option>
+                                        <option class="blackColor">2</option>
+                                        <option class="blackColor">3</option>
+                                    </select>
+                                    <small class="Kg">Kg</small>
+                                </div>
+                            </div>
+                            <div class="QuantityBox">
+                                <label>Quantity</label>
+                                <div class="QuantityDiv">
+                                    <input type="number" class="quantityInput bgGreen borderWhite">
+                                    <small class="QuantitySmallNegative">-</small>
+                                    <small class="QuantitySmallPlus">+</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- button -->
+                        <button class="cardBtn d-flex">Add to cart <span>></span></button>
+                    </div>
+                    <span class="heart">&#9825;</span>
+                </div>
+                <img src="img/right.png" class="rightFlash">
+            </section>
+        </section>
+
+        <!-- ///////best products///// -->
+        <!-- title -->
+        <section class="mainSecBestProduct">
+            <div class="titleIntroduction d-flex">
+                <strong class="textTitleInt">Categories</strong>
+                <button class="titleBtn d-flex">show more <span>></span></button>
+            </div>
+            <!-- main box for best products -->
+            <div class="mainBoxBestProduce d-flex">
+                <!-- the first card(Orange) -->
+                <div class="cardContainer d-flex">
+                    <div class="informations d-flex">
+                        <span class="BestProduceTitle">Juices</span>
+                        <strong>Orange Shake</strong>
+                        <div class="starBox d-flex">
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                        </div>
+                        <button class="d-flex">Add to Cart <span>></span></button>
+                    </div>
+                    <img src="img/orange.png" class="BestProductImg">
+                </div>
+                <!-- the second card (yellow) -->
+                <div class="cardContainer2 d-flex">
+                    <div class="informations d-flex">
+                        <span class="BestProduceTitle">Juices</span>
+                        <strong>Orange Shake</strong>
+                        <div class="starBox d-flex">
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                        </div>
+                        <button class="d-flex">Add to Cart <span>></span></button>
+                    </div>
+                    <img src="img/banana.png" class="BestProductImg">
+                </div>
+                <!-- the third card(green) -->
+                <div class="cardContainer3 d-flex">
+                    <div class="informations d-flex">
+                        <span class="BestProduceTitle">Juices</span>
+                        <strong>Orange Shake</strong>
+                        <div class="starBox d-flex">
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                        </div>
+                        <button class="d-flex">Add to Cart <span>></span></button>
+                    </div>
+                    <img src="img/kiwi.png" class="BestProductImg">
+                </div>
+                <!-- the forth card(red) -->
+                <div class="cardContainer4 d-flex">
+                    <div class="informations d-flex">
+                        <span class="BestProduceTitle">Juices</span>
+                        <strong>Orange Shake</strong>
+                        <div class="starBox d-flex">
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="bestProStar">&#9733;</span>
+                            <span class="rating">(1)</span>
+                        </div>
+                        <div class="sellBox d-flex">
+                            <b>175.00</b>
+                            <small>DA</small>
+                        </div>
+                        <button class="d-flex">Add to Cart <span>></span></button>
+                    </div>
+                    <img src="img/strawberry.png" class="BestProductImg">
+                </div>
+            </div>
+        </section>
+        <!-- main banner -->
+        <section class="mainBannerSection d-flex">
+            <!-- box left -->
+            <div class="mainBannerBoxLeft d-flex">
+                <div class="mainBannerInformation">
+                    <h1>Fruits & <br>Vegetables</h1>
+                    <p>these superfoods are packed with vital nutrients including vitamins
+                        and minerals that can help keep you health.plus,they are easy to enjoy-just add
+                        water and ley the magic happen!</p>
+                    <button class="titleBtn d-flex">View More <span>></span></button>
+                </div>
+            </div>
+            <!-- box right -->
+            <div class="mainBannerBoxRight d-flex">
+                <div class="mainBannerInformation">
+                    <h1>Fruits & <br>Vegetables</h1>
+                    <p>these superfoods are packed with vital nutrients including vitamins
+                        and minerals that can help keep you health.plus,they are easy to enjoy-just
+                        add water and ley the magic happen!</p>
+                    <button class="titleBtn d-flex">View More <span>></span></button>
+                </div>
+            </div>
+        </section>
+        <!-- opinions and comments -->
+        <section class="mainOpinionSection d-flex">
+            <div class="mainLeftOpinion">
+                <h1>Categories</h1>
+                <p>these superfoods are packed with vital nutrients including vitamins
+                    and minerals that can help keep you health.plus,they are easy to
+                    enjoy-just add water and ley the magic happen!</p>
+                <button class="titleBtn d-flex OpinionBtn">Show more <span>></span></button>
+            </div>
+            <div class="mainRightOpinion d-flex">
+                <!-- Excellent service left -->
+                <div class="excellentSLeft">
+                    <div class="starBox d-flex">
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9734;</span>
+                        <span class="rating">4.5/5</span>
+                    </div>
+                    <h3>Excellent Service</h3>
+                    <p>these superfoods are packed with vital nutrients
+                        including vitamins and minerals that can help keep you health.
+                        plus,they are easy to enjoy-just add water and ley the magic happen!
+                    </p>
+                    <div class="client d-flex">
+                        <img src="img/client1.jpg" class="clientImg">
+                        <div class="clientInformation d-flex">
+                            <b>Louise Patrig</b>
+                            <small>Client</small>
+                        </div>
+                    </div>
+                </div>
+                <!-- Excellent service right -->
+                <div class="excellentSRight">
+                    <div class="starBox d-flex">
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9733;</span>
+                        <span class="star"> &#9734;</span>
+                        <span class="rating">4.5/5</span>
+                    </div>
+                    <h3>Excellent Service</h3>
+                    <p>these superfoods are packed with vital nutrients
+                        including vitamins and minerals that can help keep you health.
+                        plus,they are easy to enjoy-just add water and ley the magic happen!
+                    </p>
+                    <div class="client d-flex">
+                        <img src="img/client2.jpg" class="clientImg">
+                        <div class="clientInformation d-flex">
+                            <b>Louise Patrig</b>
+                            <small>Client</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Blog and articles -->
+        <section class="BandAsection">
+            <div class="articleTitleBox d-flex">
+                <h2>Blog & Article</h2>
+                <p>these superfoods are packed with vital nutrients including vitamins
+                    and minerals that can help keep you health.plus,they are easy to enjoy-just
+                    add water and ley the magic happen!
+                </p>
+            </div>
+            <div class="articleSection d-flex">
+                <!-- the first article -->
+                <div class="articleCard">
+                    <img src="img/lemon1.jpg" class="articleImg">
+                    <div class="articleInformation">
+                        <h4>Fruit is an Essential food for our life</h4>
+                        <p>these superfoods are packed with vital nutrients including vitamins
+                            and minerals that can help keep you health.plus,they are easy to enjoy-just
+                            add water and ley the magic happen!
+                        </p>
+                        <button class="articleBtn d-flex ">Read More<span>></span></button>
+                    </div>
+                </div>
+                <!-- the second article -->
+                <div class="articleCard">
+                    <img src="img/blueBerry.jpg" class="articleImg">
+                    <div class="articleInformation">
+                        <h4>Fruit is an Essential food for our life</h4>
+                        <p>these superfoods are packed with vital nutrients including vitamins
+                            and minerals that can help keep you health.plus,they are easy to enjoy-just
+                            add water and ley the magic happen!
+                        </p>
+                        <button class="articleBtn d-flex ">Read More<span>></span></button>
+                    </div>
+                </div>
+                <!-- the third article -->
+                <div class="articleCard">
+                    <img src="img/narengy.jpg" class="articleImg">
+                    <div class="articleInformation">
+                        <h4>Fruit is an Essential food for our life</h4>
+                        <p>these superfoods are packed with vital nutrients including vitamins
+                            and minerals that can help keep you health.plus,they are easy to enjoy-just
+                            add water and ley the magic happen!
+                        </p>
+                        <button class="articleBtn d-flex ">Read More<span>></span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- scroll to the top of the page -->
+        <a href="#header"><img src="img/topScroll2.svg" class="topScroll"></a>
+    </main>
+    <footer class="footer">
+        <div class="backgroundFooter"></div>
+        <section class="footerSection d-flex">
+            <div class="footerTitle1">
+                <h4 class="yellowColor">Foodmart</h4>
+                <p>these superfoods are packed with vital nutrients including vitamins
+                    and minerals that can help keep you health.plus,they are easy to enjoy-just
+                    add water and ley the magic happen!
+                </p>
+            </div>
+            <ul class="footerUl">
+                <li><strong>Navigation</strong></li>
+                <li class="mt-1">search</li>
+                <li>categories</li>
+                <li>my cart</li>
+                <li>wishlist</li>
+            </ul>
+
+            <ul class="footerUl">
+                <li><strong>Navigation</strong></li>
+                <li class="mt-1">search</li>
+                <li>my cart</li>
+                <li>categories</li>
+                <li>wishlist</li>
+                <li>favorites</li>
+            </ul>
+            <div class="footerTitle2">
+                <h4>Foodmart</h4>
+                <p>these superfoods are packed with vital nutrients including vitamins
+                    and minerals that can help keep you health.plus,they are easy to enjoy-just
+                    add water and ley the magic happen!
+                </p>
+                <div class="emailBox d-flex">
+                    <input type="email" placeholder="Enter email address">
+                    <a href="#"><img src="img/blackFlashR.png" class="aImg"></a>
+                </div>
+            </div>
+        </section>
+        <div class="bottomFooter d-flex">
+            <span>2024 All Right Reserved</span>
+            <span>Made by <span class="yellowColor">Mahdiye Koohjany</span></span>
+        </div>
+    </footer>
+</body>
+
+</html>
